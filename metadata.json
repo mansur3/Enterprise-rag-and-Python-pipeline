@@ -1,0 +1,6 @@
+{
+  "name": "RAG Foundry — Enterprise RAG & Python Pipeline Studio",
+  "description": "Interactive enterprise Retrieval-Augmented Generation workbench with editable architecture layers, multi-model Python code generation, live Gemini embeddings, hybrid search, graph traversal, and read-only Text-to-SQL execution across six enterprise use cases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
